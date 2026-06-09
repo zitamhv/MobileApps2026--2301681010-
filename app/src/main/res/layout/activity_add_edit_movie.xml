@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_green">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/screenTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Добави филм"
+            android:textColor="@color/dark_green"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/titleInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Заглавие"
+            android:inputType="text"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/genreInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Жанр"
+            android:inputType="text"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/yearInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Година"
+            android:inputType="number"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/ratingInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Рейтинг 1-10"
+            android:inputType="numberDecimal"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/notesInput"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Бележки"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:padding="14dp" />
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Запази"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>
